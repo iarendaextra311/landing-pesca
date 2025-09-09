@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ebook - 10 Melhores Massas para Pesca de Tambaqui</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #eaf7f0;
+      color: #222;
+      text-align: center;
+    }
+    header {
+      background: linear-gradient(90deg, #004d40, #00796b);
+      color: white;
+      padding: 30px 20px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    .ebook-img {
+      width: 280px;
+      border-radius: 12px;
+      margin: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .benefits {
+      text-align: left;
+      margin: 30px auto;
+      max-width: 700px;
+      font-size: 1.1rem;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .benefits h2 {
+      color: #00796b;
+    }
+    .btn {
+      display: inline-block;
+      background: #388e3c;
+      color: white;
+      padding: 18px 28px;
+      margin-top: 20px;
+      font-size: 1.3rem;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .btn:hover {
+      background: #2e7d32;
+    }
+    /* Contador */
+    .countdown {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #d32f2f;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎣 Ebook Exclusivo: As 10 Melhores Massas para Pesca de Tambaqui</h1>
+    <p>Aprenda os segredos para atrair e fisgar os maiores tambas!</p>
+  </header>
+
+  <div class="container">
+    <img src="EBOOK PESCA.jpg" alt="Ebook Pesca" class="ebook-img">
+    <img src="download (1).jpg" alt="Pescador com Tambaqui" class="ebook-img">
+
+    <div class="benefits">
+      <h2>✅ O que você vai aprender:</h2>
+      <ul>
+        <li>Receitas testadas e aprovadas para atrair tambaquis gigantes.</li>
+        <li>Massas fáceis de preparar, sem gastar muito.</li>
+        <li>Segredos que aumentam suas chances de fisgar mais peixes.</li>
+        <li>Dicas usadas por pescadores experientes.</li>
+      </ul>
+    </div>
+
+    <!-- Contador de urgência -->
+    <div class="countdown">
+      ⏳ Oferta especial termina em: <span id="timer">00:15:00</span>
+    </div>
+
+    <a href="https://pay.hotmart.com/J80781104Q?bid=1757440282719" class="btn" target="_blank">
+      👉 Quero Meu Ebook Agora por Apenas R$20!
+    </a>
+  </div>
+
+  <script>
+    // Contador regressivo (15 minutos)
+    let time = 15 * 60;
+    const timerElement = document.getElementById("timer");
+
+    function updateTimer() {
+      let minutes = Math.floor(time / 60);
+      let seconds = time % 60;
+      seconds = seconds < 10 ? "0" + seconds : seconds;
+      timerElement.textContent = `00:${minutes}:${seconds}`;
+      time--;
+      if (time < 0) {
+        timerElement.textContent = "Expirado!";
+      }
+    }
+    setInterval(updateTimer, 1000);
+  </script>
+</body>
+</html>
